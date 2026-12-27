@@ -749,7 +749,6 @@ const PART_FIXES = {
     // Wowhead links the fragment that buys the item and puts the place in
     // brackets after it; the link is stripped and the brackets stay.
     "(Labyrinth of Kindo'jan)": "The Labyrinth of Kindo'jan",
-    "Labyrinth of Kindo'jan": "The Labyrinth of Kindo'jan",
 
     // Season 1 leftovers. Two Mythic+ guides (Retribution Paladin, Devourer
     // Demon Hunter) are still on Season 1 upstream, and a few Season 2 guides
