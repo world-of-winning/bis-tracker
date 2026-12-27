@@ -2,7 +2,7 @@
  * Reading a Wowhead BiS guide page.
  *
  * Everything here is a pure function over text. Fetching, caching and the
- * browser headers the edge insists on live outside, the way priority-groups
+ * page check live outside, the way priority-groups
  * keeps its derivation clear of the network.
  *
  * The page arrives fully rendered: the guide body is a JSON-escaped JS string

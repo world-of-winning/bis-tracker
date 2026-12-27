@@ -1879,17 +1879,27 @@ async function processSpec(spec, { force = false } = {}) {
 
             const bisMatch = arraysEqual(existingBis, crawledBis);
             const mythicMatch = arraysEqual(existingMythic, crawledMythic);
+            // The guides naming the same items says nothing about whether
+            // the items still roll the same stats.
+            const expired = [
+                ...new Set([...existingBis, ...existingMythic]),
+            ].filter((id) => isStale(`${id}-0`));
 
             if (
                 !force &&
                 bisMatch &&
                 mythicMatch &&
+                expired.length === 0 &&
                 existingBis.length >= 14 &&
                 existingMythic.length >= 14
             ) {
                 console.log(`  No changes from either guide — skipping lookups`);
                 return "unchanged";
             }
+            if (expired.length > 0)
+                console.log(
+                    `  ${expired.length} items have an expired tooltip, refetching`,
+                );
             if (!bisMatch)
                 console.log(
                     `  BIS changed (Wowhead): ${existingBis.length} → ${crawledBis.length} items`,

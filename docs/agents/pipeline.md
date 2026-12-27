@@ -13,7 +13,7 @@ have run first, and what breaks when it hasn't.
 | `wago-db2.mjs` | The client's DB2 tables as CSV from wago.tools: an RFC 4180 parser, a cached fetch, a name index, and `dropTable()` — the `JournalEncounterItem` → `JournalEncounter` → `JournalInstance` join that says what drops where. |
 | `priority-groups.mjs` | The stat-priority derivation: murlok's published chart → equivalence groups. No network, no disk, so it is testable against fixtures. |
 | `wowhead-guide.mjs` | Reading a Wowhead BiS guide page: `guideMarkup`, `bisItemsBlock`, `pickGearTab`, `parseGearRows`. Pure text in, rows out — no network, tested against three stored pages. |
-| `wowhead-guide-cache.mjs` | The other half of that: `guideUrl`, and `fetchGuidePage` with the browser headers Wowhead's edge insists on and a page cache in `scripts/.wowhead-guide-cache/`. |
+| `wowhead-guide-cache.mjs` | The other half of that: `guideUrl`, and `fetchGuidePage`, which refuses a page with no guide body in it (a WAF challenge arrives as a 202), and a page cache in `scripts/.wowhead-guide-cache/`. |
 | `wowhead-gear-tabs.mjs` | `GEAR_TABS` — the four specs whose page publishes more than one gear table, and which tab each is played as. By hand, on purpose. |
 | `gear-slots.mjs` | Which slot a guide row is about: `resolveSlot`, `detectWeaponType`, `assignSlots`. Shared by the build and by change detection, so the two cannot disagree about which rows reach the file. |
 | `cross-check.mjs` | Reading the two publishers' rows against the game: `rowFaults`, `crossCheck`. Pure — the caller fetches the tooltips and the loot table and hands them in. |
@@ -107,7 +107,8 @@ shared, so cross-checking costs no second pass over three hundred tooltips.
 Change detection compares **item ids**, not names: names left the data files for
 `src/i18n/items` and the comparison that read them had nothing left to read, so every
 spec rebuilt from scratch on every run. A Maxroll name that does not resolve exactly
-makes the comparison fail and the spec rebuild — the safe direction.
+makes the comparison fail and the spec rebuild — the safe direction. An expired tooltip on
+any BIS or MYTHIC item rebuilds the spec too: the same ids can carry re-itemised stats.
 
 The link to priority is two-way. It reads `priority-stats.json` for the spec's
 groups; if there is no entry it falls back to Maxroll's own stat-priority widget

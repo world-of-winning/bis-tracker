@@ -5,40 +5,21 @@
  * This is the other half: the request Wowhead's edge will accept, and a cache
  * of pages as they arrived.
  *
- * Wowhead answers a plain user-agent with "403 Request blocked" on the first
- * request of a session, and answers the same URLs with 200 once the headers a
- * browser navigation carries are present. robots.txt permits /guide/ to * and
- * sets no crawl delay; a forty-spec pass at this pacing takes about three
- * minutes and drew no throttling in testing. See ADR 0006.
+ * Requests go out with Node's own default headers. Wowhead's edge answers a
+ * request dressed as Chrome with an AWS WAF challenge: a 202 carrying a
+ * script and no guide. robots.txt permits /guide/ to * and sets no crawl
+ * delay; requests are paced regardless. See ADR 0006.
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "fs";
 import { dirname, resolve } from "path";
 import { fileURLToPath } from "url";
+import { guideMarkup } from "./wowhead-guide.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const CACHE_DIR = resolve(__dirname, ".wowhead-guide-cache");
-const INDEX_FILE = resolve(CACHE_DIR, "index.json");
 const DAY_MS = 24 * 60 * 60 * 1000;
 
 export const GUIDE_MAX_AGE_DAYS = 14;
-
-const HEADERS = {
-    "User-Agent":
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 " +
-        "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-    Accept:
-        "text/html,application/xhtml+xml,application/xml;q=0.9," +
-        "image/avif,image/webp,*/*;q=0.8",
-    "Accept-Language": "en-US,en;q=0.9",
-    "sec-ch-ua": '"Chromium";v="131", "Not_A Brand";v="24"',
-    "sec-ch-ua-mobile": "?0",
-    "sec-ch-ua-platform": '"Windows"',
-    "Sec-Fetch-Dest": "document",
-    "Sec-Fetch-Mode": "navigate",
-    "Sec-Fetch-Site": "none",
-    "Sec-Fetch-User": "?1",
-    "Upgrade-Insecure-Requests": "1",
-};
 
 // The class slug is the SimC class with a hyphen at the word boundary; the
 // spec slug is the SimC spec verbatim, with one exception. Checked against
@@ -55,10 +36,10 @@ export function guideUrl(simcClass, simcSpec) {
     return `https://www.wowhead.com/guide/classes/${cls}/${spec}/bis-gear`;
 }
 
-function readIndex() {
-    if (!existsSync(INDEX_FILE)) return {};
+function readIndex(indexFile) {
+    if (!existsSync(indexFile)) return {};
     try {
-        return JSON.parse(readFileSync(INDEX_FILE, "utf8"));
+        return JSON.parse(readFileSync(indexFile, "utf8"));
     } catch {
         return {};
     }
@@ -72,17 +53,27 @@ const delay = (ms) => new Promise((r) => setTimeout(r, ms));
  * A page that cannot be refetched is used stale and reported, the way the
  * page cache in generate-priority-stats already behaves: an old page beats no
  * page, and the caller is told which it got.
+ *
+ * Only a page with a guide body in it counts, on the way in and on the way
+ * out: a challenge page is a success by status code, and once cached it would
+ * stand in for the guide until it expired.
  */
 export async function fetchGuidePage(
     key,
     simcClass,
     simcSpec,
-    { maxAgeDays = GUIDE_MAX_AGE_DAYS, pacingMs = 4000 } = {},
+    {
+        maxAgeDays = GUIDE_MAX_AGE_DAYS,
+        pacingMs = 4000,
+        cacheDir = CACHE_DIR,
+    } = {},
 ) {
-    if (!existsSync(CACHE_DIR)) mkdirSync(CACHE_DIR, { recursive: true });
-    const file = resolve(CACHE_DIR, `${key}.html`);
-    const index = readIndex();
-    const cached = existsSync(file) ? readFileSync(file, "utf8") : null;
+    if (!existsSync(cacheDir)) mkdirSync(cacheDir, { recursive: true });
+    const file = resolve(cacheDir, `${key}.html`);
+    const indexFile = resolve(cacheDir, "index.json");
+    const index = readIndex(indexFile);
+    const stored = existsSync(file) ? readFileSync(file, "utf8") : null;
+    const cached = stored && guideMarkup(stored) ? stored : null;
     const age = index[key] ? Date.now() - index[key] : Infinity;
     if (cached && age <= maxAgeDays * DAY_MS) {
         return { html: cached, from: "cache" };
@@ -91,12 +82,16 @@ export async function fetchGuidePage(
     const url = guideUrl(simcClass, simcSpec);
     try {
         await delay(pacingMs);
-        const res = await fetch(url, { headers: HEADERS });
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const res = await fetch(url);
+        const waf = res.headers.get("x-amzn-waf-action");
+        if (waf) throw new Error(`HTTP ${res.status}, WAF ${waf} for ${url}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
         const html = await res.text();
+        if (!guideMarkup(html))
+            throw new Error(`HTTP ${res.status} with no guide body for ${url}`);
         writeFileSync(file, html, "utf8");
         index[key] = Date.now();
-        writeFileSync(INDEX_FILE, JSON.stringify(index), "utf8");
+        writeFileSync(indexFile, JSON.stringify(index), "utf8");
         return { html, from: "network" };
     } catch (err) {
         if (cached) return { html: cached, from: "stale", error: err.message };
