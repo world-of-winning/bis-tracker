@@ -1,5 +1,26 @@
 # Changelog
 
+## v2.5.0
+
+[compare changes](https://github.com/world-of-winning/bis-tracker/compare/v2.4.1...v2.5.0)
+
+### 🚀 Enhancements
+
+- Add the 12.1.5 raid and labyrinth ([c946bab](https://github.com/world-of-winning/bis-tracker/commit/c946bab))
+
+### 🩹 Fixes
+
+- Stop caching Wowhead's challenge page as a guide ([5109606](https://github.com/world-of-winning/bis-tracker/commit/5109606))
+
+### 🏡 Chore
+
+- Regenerate spec data from the current guides ([e63b54d](https://github.com/world-of-winning/bis-tracker/commit/e63b54d))
+- Tidy comments and drop an unused alias ([cba2359](https://github.com/world-of-winning/bis-tracker/commit/cba2359))
+
+### ❤️ Contributors
+
+- World Of Winning ([@world-of-winning](https://github.com/world-of-winning))
+
 ## v2.4.1
 
 [compare changes](https://github.com/world-of-winning/bis-tracker/compare/v2.4.0...v2.4.1)
