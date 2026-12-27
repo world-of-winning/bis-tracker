@@ -13,10 +13,10 @@ export default defineConfig({
   plugins: [react(), cloudflare({ inspectorPort: 15356 }), seoPlugin()],
   server: { host: true, port: 15355, strictPort: true },
   build: {
-    rollupOptions: {
+    rolldownOptions: {
       output: {
-        manualChunks: {
-          vendor: ['react', 'react-dom'],
+        codeSplitting: {
+          groups: [{ name: 'vendor', test: /node_modules[\\/](react|react-dom|scheduler)[\\/]/ }],
         },
       },
     },
