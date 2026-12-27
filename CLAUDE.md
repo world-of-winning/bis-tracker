@@ -4,7 +4,7 @@
 BiS (Best in Slot) item tracker for WoW. SimC import for gear analysis, farming priority sorting, per-dungeon alt item display.
 
 ## Tech Stack
-- **Framework:** React 18 + Vite
+- **Framework:** React 19 + Vite 8
 - **Styling:** CSS (src/styles.css) + inline styles
 - **Storage:** localStorage (src/storage.js)
 - **External API:** Wowhead tooltip API (nether.wowhead.com) — dynamic item stat lookup
