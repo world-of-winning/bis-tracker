@@ -96,14 +96,14 @@ export async function tableRows(table, wagoLocale, opts) {
     return out;
 }
 
-/** id -> Name_lang, for one table in one locale. */
+/** id -> name, for one table in one locale. Map spells the column its own way. */
 export async function nameIndex(table, wagoLocale, opts) {
     const rows = parseCsv(await fetchTable(table, wagoLocale, opts));
     const header = rows[0];
     const idCol = header.indexOf("ID");
-    const nameCol = header.indexOf("Name_lang");
+    const nameCol = header.indexOf(table === "Map" ? "MapName_lang" : "Name_lang");
     if (idCol < 0 || nameCol < 0) {
-        throw new Error(`${table} has no ID/Name_lang column (got ${header.join(", ")})`);
+        throw new Error(`${table} has no ID or name column (got ${header.join(", ")})`);
     }
     const index = new Map();
     for (let i = 1; i < rows.length; i++) {

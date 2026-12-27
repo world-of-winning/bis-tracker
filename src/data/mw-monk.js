@@ -59,6 +59,7 @@ export var ALTS = [
   { forSlot: "back", id: 251132, source: "Murder Row", stats: ["crit","mastery"] },
   { forSlot: "back", id: 268248, source: "The Venomous Abyss", stats: ["crit","vers"] },
   { forSlot: "back", id: 159288, source: "Kings' Rest", stats: ["mastery","vers"] },
+  { forSlot: "chest", id: 281236, source: "The Unbinding of Kith'ix", stats: ["crit","haste"] },
   { forSlot: "chest", id: 251159, source: "Den of Nalorakk", stats: ["haste","mastery"] },
   { forSlot: "chest", id: 268235, source: "The Venomous Abyss", stats: ["haste","mastery"] },
   { forSlot: "chest", id: 239048, source: "Kings' Rest", stats: ["crit","mastery"] },
@@ -88,6 +89,7 @@ export var ALTS = [
   { forSlot: "neck", id: 268251, source: "The Venomous Abyss", stats: ["haste","mastery"] },
   { forSlot: "neck", id: 251234, source: "Voidscar Arena", stats: ["crit","mastery"] },
   { forSlot: "ring", id: 268252, source: "The Venomous Abyss", stats: ["crit","haste"] },
+  { forSlot: "ring", id: 281029, source: "The Unbinding of Kith'ix", stats: ["haste","mastery"] },
   { forSlot: "ring", id: 252258, source: "Voidscar Arena", stats: ["haste","mastery"] },
   { forSlot: "ring", id: 251136, source: "Murder Row", stats: ["crit","mastery"] },
   { forSlot: "ring", id: 158366, source: "Temple of Sethraliss", stats: ["crit","mastery"] },
@@ -117,6 +119,8 @@ export var ALTS = [
   { forSlot: "trinket", id: 158374, source: "Temple of Sethraliss", stats: [] },
   { forSlot: "trinket", id: 250214, source: "The Blinding Vale", stats: [] },
   { forSlot: "trinket", id: 250259, source: "The Blinding Vale", stats: [] },
+  { forSlot: "trinket", id: 280617, source: "The Unbinding of Kith'ix", stats: [] },
+  { forSlot: "trinket", id: 281215, source: "The Unbinding of Kith'ix", stats: [] },
   { forSlot: "trinket", id: 270160, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 270164, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 270165, source: "The Venomous Abyss", stats: [] },
@@ -176,6 +180,7 @@ export var KNOWN_STATS = {
   271517:["haste","mastery"],271518:["crit","vers"],271519:["crit","mastery"],271520:["haste","vers"],
   271522:["haste","mastery"],271875:["haste"],273649:[],273774:["crit","vers"],
   273781:["crit","haste"],273791:["crit","haste"],273792:["crit","haste"],273796:[],
-  273797:[],275937:[],275938:[],281227:[],
+  273797:[],275937:[],275938:[],280617:[],
+  281029:["haste","mastery"],281215:[],281227:[],281236:["crit","haste"],
 };
 

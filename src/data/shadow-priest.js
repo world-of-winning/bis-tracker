@@ -26,11 +26,11 @@ export var BIS = [
   { slot: "wrist", id: 239648, source: "Crafted", stats: [] },
   { slot: "hands", id: 271556, source: "Tier", stats: ["crit","mastery"], originalItemId: 268243 },
   { slot: "waist", id: 239649, source: "Crafted", stats: [] },
-  { slot: "legs", id: 281235, source: "Unbinding of Kith'Ix", stats: ["crit","mastery"], originalItemId: 251160 },
+  { slot: "legs", id: 281235, source: "The Unbinding of Kith'ix", stats: ["crit","mastery"], originalItemId: 251160 },
   { slot: "feet", id: 268255, source: "The Coiled Altar", stats: ["haste","mastery"] },
-  { slot: "finger1", id: 281029, source: "Unbinding of Kith'Ix", stats: ["haste","mastery"] },
+  { slot: "finger1", id: 281029, source: "The Unbinding of Kith'ix", stats: ["haste","mastery"] },
   { slot: "finger2", id: 268249, source: "Vashnik the Malignant", stats: ["crit","mastery"] },
-  { slot: "trinket1", id: 281215, source: "Unbinding of Kith'Ix", stats: [] },
+  { slot: "trinket1", id: 281215, source: "The Unbinding of Kith'ix", stats: [] },
   { slot: "trinket2", id: 250215, source: "Murder Row", stats: [] },
 ];
 
@@ -119,6 +119,7 @@ export var ALTS = [
   { forSlot: "trinket", id: 250214, source: "The Blinding Vale", stats: [] },
   { forSlot: "trinket", id: 250254, source: "The Blinding Vale", stats: [] },
   { forSlot: "trinket", id: 250259, source: "The Blinding Vale", stats: [] },
+  { forSlot: "trinket", id: 280835, source: "The Unbinding of Kith'ix", stats: [] },
   { forSlot: "trinket", id: 270161, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 270162, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 270164, source: "The Venomous Abyss", stats: [] },
@@ -179,7 +180,7 @@ export var KNOWN_STATS = {
   271681:["crit","mastery"],271874:["mastery"],273649:[],273773:["crit","mastery"],
   273778:["haste","mastery"],273779:["crit","haste"],273781:["crit","haste"],273785:["haste","mastery"],
   273786:["crit","haste"],273792:["crit","haste"],273794:[],273796:[],
-  275937:[],275938:[],281029:["haste","mastery"],281215:[],
-  281227:[],281235:["crit","mastery"],
+  275937:[],275938:[],280835:[],281029:["haste","mastery"],
+  281215:[],281227:[],281235:["crit","mastery"],
 };
 

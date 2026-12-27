@@ -69,6 +69,7 @@ export var ALTS = [
   { forSlot: "feet", id: 251125, source: "Murder Row", stats: ["crit","vers"] },
   { forSlot: "feet", id: 251145, source: "Den of Nalorakk", stats: ["haste","vers"] },
   { forSlot: "hands", id: 193752, source: "Ruby Life Pools", stats: ["crit","mastery"] },
+  { forSlot: "hands", id: 281238, source: "The Unbinding of Kith'ix", stats: ["crit","mastery"] },
   { forSlot: "hands", id: 268238, source: "The Tidebound Grotto", stats: ["crit","haste"] },
   { forSlot: "hands", id: 251165, source: "The Blinding Vale", stats: ["crit","vers"] },
   { forSlot: "hands", id: 251152, source: "Den of Nalorakk", stats: ["haste","vers"] },
@@ -89,6 +90,7 @@ export var ALTS = [
   { forSlot: "neck", id: 268251, source: "The Venomous Abyss", stats: ["haste","mastery"] },
   { forSlot: "ring", id: 251136, source: "Murder Row", stats: ["crit","mastery"] },
   { forSlot: "ring", id: 158366, source: "Temple of Sethraliss", stats: ["crit","mastery"] },
+  { forSlot: "ring", id: 281029, source: "The Unbinding of Kith'ix", stats: ["haste","mastery"] },
   { forSlot: "ring", id: 268252, source: "The Venomous Abyss", stats: ["crit","haste"] },
   { forSlot: "ring", id: 251148, source: "Den of Nalorakk", stats: ["crit","vers"] },
   { forSlot: "ring", id: 162544, source: "Temple of Sethraliss", stats: ["mastery","vers"] },
@@ -118,6 +120,7 @@ export var ALTS = [
   { forSlot: "trinket", id: 158374, source: "Temple of Sethraliss", stats: [] },
   { forSlot: "trinket", id: 250214, source: "The Blinding Vale", stats: [] },
   { forSlot: "trinket", id: 250259, source: "The Blinding Vale", stats: [] },
+  { forSlot: "trinket", id: 280617, source: "The Unbinding of Kith'ix", stats: [] },
   { forSlot: "trinket", id: 270160, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 270164, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 270165, source: "The Venomous Abyss", stats: [] },
@@ -184,6 +187,7 @@ export var KNOWN_STATS = {
   271484:["crit","mastery"],271486:["crit","haste"],271876:["mastery"],273649:[],
   273775:["mastery","vers"],273778:["haste","mastery"],273781:["crit","haste"],273789:["crit","haste"],
   273792:["crit","haste"],273796:[],273797:[],275070:["crit","haste"],
-  275937:[],275938:[],281215:[],281227:[],
+  275937:[],275938:[],280617:[],281029:["haste","mastery"],
+  281215:[],281227:[],281238:["crit","mastery"],
 };
 

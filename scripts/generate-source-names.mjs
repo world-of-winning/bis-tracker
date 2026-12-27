@@ -128,6 +128,11 @@ const SOURCE_IDS = {
     // The Tidebound Grotto (1317) — the instance and its one boss
     "The Tidebound Grotto": { table: "JournalInstance", id: 1317 },
     "Nymrissa Wavecaller": { table: "JournalEncounter", id: 2849 },
+    // The Unbinding of Kith'ix (1324) — the instance and its one boss
+    "The Unbinding of Kith'ix": { table: "JournalInstance", id: 1324 },
+    "Kith'ix": { table: "JournalEncounter", id: 2896 },
+    // A delve, so it has no journal row; Map is where the client names it.
+    "The Labyrinth of Kindo'jan": { table: "Map", id: 3043 },
     // The Venomous Abyss (1320). The instance itself is a source too, not only
     // its bosses: find-alts files a raid drop under the instance, which is what
     // a player queues for, so every ALTS raid row names this one string.

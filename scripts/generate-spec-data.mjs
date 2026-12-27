@@ -730,6 +730,7 @@ const PART_FIXES = {
     "Twin Fangs": "The Twin Fangs",
     "Lost Explorers": "The Lost Explorers",
     "The Lost Exploreres": "The Lost Explorers",
+    "The lost Explorers": "The Lost Explorers",
     Nymrissa: "Nymrissa Wavecaller",
     Vashnik: "Vashnik the Malignant",
     "Vashnik The Malignant": "Vashnik the Malignant",
@@ -737,6 +738,18 @@ const PART_FIXES = {
     "Nez'Kali the Soulcoiler": "Nek'zali the Soulcoiler",
     Ulatek: "Ula'tek",
     "Ula'tel": "Ula'tek",
+
+    // The Unbinding of Kith'ix, added in 12.1.5
+    Kithix: "Kith'ix",
+    "Kith'Ix": "Kith'ix",
+    "Kyth'ix": "Kith'ix",
+    "General Kith'ix": "Kith'ix",
+    "Unbinding of Kith'Ix": "The Unbinding of Kith'ix",
+
+    // Wowhead links the fragment that buys the item and puts the place in
+    // brackets after it; the link is stripped and the brackets stay.
+    "(Labyrinth of Kindo'jan)": "The Labyrinth of Kindo'jan",
+    "Labyrinth of Kindo'jan": "The Labyrinth of Kindo'jan",
 
     // Season 1 leftovers. Two Mythic+ guides (Retribution Paladin, Devourer
     // Demon Hunter) are still on Season 1 upstream, and a few Season 2 guides

@@ -79,6 +79,7 @@ export var ALTS = [
   { forSlot: "legs", id: 273786, source: "Altar of Fangs", stats: ["crit","haste"] },
   { forSlot: "legs", id: 251160, source: "Den of Nalorakk", stats: ["crit","haste"] },
   { forSlot: "legs", id: 193750, source: "Ruby Life Pools", stats: ["crit","mastery"] },
+  { forSlot: "legs", id: 281235, source: "The Unbinding of Kith'ix", stats: ["crit","mastery"] },
   { forSlot: "legs", id: 268236, source: "The Venomous Abyss", stats: ["mastery","vers"] },
   { forSlot: "neck", id: 273781, source: "Altar of Fangs", stats: ["crit","haste"] },
   { forSlot: "neck", id: 251173, source: "Den of Nalorakk", stats: ["crit","haste"] },
@@ -87,6 +88,7 @@ export var ALTS = [
   { forSlot: "neck", id: 268251, source: "The Venomous Abyss", stats: ["haste","mastery"] },
   { forSlot: "ring", id: 273792, source: "Altar of Fangs", stats: ["crit","haste"] },
   { forSlot: "ring", id: 268249, source: "The Venomous Abyss", stats: ["crit","mastery"] },
+  { forSlot: "ring", id: 281029, source: "The Unbinding of Kith'ix", stats: ["haste","mastery"] },
   { forSlot: "ring", id: 252258, source: "Voidscar Arena", stats: ["haste","mastery"] },
   { forSlot: "ring", id: 159459, source: "Kings' Rest", stats: ["haste","vers"] },
   { forSlot: "ring", id: 268266, source: "The Tidebound Grotto", stats: ["haste","vers"] },
@@ -114,6 +116,8 @@ export var ALTS = [
   { forSlot: "trinket", id: 158368, source: "Temple of Sethraliss", stats: [] },
   { forSlot: "trinket", id: 250254, source: "The Blinding Vale", stats: [] },
   { forSlot: "trinket", id: 250259, source: "The Blinding Vale", stats: [] },
+  { forSlot: "trinket", id: 280835, source: "The Unbinding of Kith'ix", stats: [] },
+  { forSlot: "trinket", id: 281215, source: "The Unbinding of Kith'ix", stats: [] },
   { forSlot: "trinket", id: 270161, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 270170, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 250224, source: "Voidscar Arena", stats: [] },
@@ -173,6 +177,7 @@ export var KNOWN_STATS = {
   271681:["crit","mastery"],271874:["mastery"],273649:[],273773:["crit","mastery"],
   273778:["haste","mastery"],273779:["crit","haste"],273781:["crit","haste"],273785:["haste","mastery"],
   273786:["crit","haste"],273792:["crit","haste"],273794:[],273796:[],
-  275937:[],275938:[],281227:[],
+  275937:[],275938:[],280835:[],281029:["haste","mastery"],
+  281215:[],281227:[],281235:["crit","mastery"],
 };
 

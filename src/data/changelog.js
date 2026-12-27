@@ -2,6 +2,13 @@
 // { date: "YYYY-MM-DD", text: { ko, en } }
 export var CHANGELOG = [
     {
+        date: "2026-12-28",
+        text: {
+            ko: "12.1.5 패치 지원 — 새 레이드 키식스 해방이 34개 스펙의 BiS와 전 40개 스펙의 Alt 목록에 들어왔다. 전 스펙의 BiS와 M+ 목록을 최신 가이드로 갱신했고, 35개 스펙의 추천 아이템이 바뀌었다. 킨도잔의 미궁에서 교환하는 장비는 고른 난이도와 상관없이 신화 등급으로 판정한다",
+            en: "Patch 12.1.5 support — the new raid, The Unbinding of Kith'ix, joins the BiS lists of 34 specs and the alt lists of all 40. Every BiS and M+ list is refreshed from the current guides, changing the picks of 35 specs. Gear exchanged in The Labyrinth of Kindo'jan is graded as Myth whatever difficulty you run",
+        },
+    },
+    {
         date: "2026-09-21",
         text: {
             ko: "BiS 목록을 Wowhead에서 가져오고 게임 데이터와 대조 — 목록의 뜻이 레이드 BiS에서 전 콘텐츠 BiS로 바뀌었다. 아이템 툴팁이나 전리품 테이블과 어긋나는 48개 행을 바로잡았고, 그중에는 한 시즌 내내 목 자리에 있던 투구가 있다. 지난 시즌 던전을 가리키던 행은 지웠다. 해일결속 동굴이 Alt 목록에 들어와 39개 스펙이 147개 항목을 얻었다",
