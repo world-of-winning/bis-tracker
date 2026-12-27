@@ -54,7 +54,7 @@ full equipment and per-item stat ratings. The ranking, and the grouping, are our
 compute. Nobody else's judgement sits in between.
 
 **BiS list (BiS 목록)** — the one item per slot a spec would end up wearing, taken over
-every kind of content at once: dungeon, raid, crafted, catalyst. It is the thing a
+every kind of content at once: dungeon, raid, crafted, catalyst, labyrinth. It is the thing a
 player's equipped gear is graded against, so it states a destination, not a week's plan.
 
 **Mythic+ list (M+ 목록)** — the best item per slot reachable by a player who runs only
@@ -110,8 +110,9 @@ the top of that track — crests close the gap inside a track, and only a track 
 forces the item to be farmed again.
 
 **Acquisition path (획득 방식)** — the kind of content an item comes from: dungeon, raid,
-crafted, or catalyst. It decides which farming difficulty applies to that item, and
-crafted has none — it is capped where it is capped whatever the player runs.
+crafted, catalyst, or labyrinth. It decides which farming difficulty applies to that
+item, and two have none: crafted is capped where it is capped whatever the player runs,
+and the labyrinth's Mythical Soul Fragments buy Myth gear whatever the player runs.
 
 Distinct from **source (출처)**, which names the specific place (`"Kings' Rest"`). The
 path is the family the source belongs to.

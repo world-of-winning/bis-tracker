@@ -85,7 +85,10 @@
         "Catalyst": "Catalyst",
         "Rotmire": "Гнилотоп",
         "The Venomous Abyss": "Отравленная бездна",
-        "The Tidebound Grotto": "Приливный грот"
+        "The Tidebound Grotto": "Приливный грот",
+        "The Unbinding of Kith'ix": "Освобождение Кит'икса",
+        "Kith'ix": "Кит'икс",
+        "The Labyrinth of Kindo'jan": "Лабиринт Киндо'джана"
     },
     "sourcesFull": {
         "Midnight Falls": "Торжество Полуночи",
@@ -108,7 +111,10 @@
         "The Lost Explorers": "Потерявшиеся исследователи",
         "Ula'tek": "Ула'тек",
         "The Venomous Abyss": "Отравленная бездна",
-        "The Tidebound Grotto": "Приливный грот"
+        "The Tidebound Grotto": "Приливный грот",
+        "The Unbinding of Kith'ix": "Освобождение Кит'икса",
+        "Kith'ix": "Кит'икс",
+        "The Labyrinth of Kindo'jan": "Лабиринт Киндо'джана"
     },
     "dungeonsFull": {
         "Pit of Saron": "Яма Сарона",

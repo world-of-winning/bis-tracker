@@ -27,11 +27,11 @@ export var BIS = [
   { slot: "legs", id: 271878, source: "Ula'tek", stats: ["crit"] },
   { slot: "feet", id: 237828, source: "Crafted", stats: [] },
   { slot: "finger1", id: 252258, source: "Voidscar Arena", stats: ["haste","mastery"] },
-  { slot: "finger2", id: 281029, source: "Kithix", stats: ["haste","mastery"] },
+  { slot: "finger2", id: 281029, source: "Kith'ix", stats: ["haste","mastery"] },
   { slot: "trinket1", id: 270173, source: "The Coiled Altar", stats: [] },
   { slot: "trinket2", id: 270175, source: "Ula'tek", stats: ["crit"] },
   { slot: "main_hand", id: 268213, source: "The Coiled Altar", stats: ["crit","mastery"] },
-  { slot: "off_hand", id: 280799, source: "Kithix", stats: [] },
+  { slot: "off_hand", id: 280799, source: "Kith'ix", stats: [] },
 ];
 
 export var MYTHIC = [
@@ -72,6 +72,7 @@ export var ALTS = [
   { forSlot: "hands", id: 268220, source: "The Venomous Abyss", stats: ["crit","haste"] },
   { forSlot: "hands", id: 251197, source: "The Blinding Vale", stats: ["mastery","vers"] },
   { forSlot: "hands", id: 251221, source: "Voidscar Arena", stats: ["mastery","vers"] },
+  { forSlot: "head", id: 281239, source: "The Unbinding of Kith'ix", stats: ["haste","mastery"] },
   { forSlot: "head", id: 268229, source: "The Venomous Abyss", stats: ["crit","haste"] },
   { forSlot: "head", id: 239050, source: "Kings' Rest", stats: ["haste","vers"] },
   { forSlot: "head", id: 251229, source: "Voidscar Arena", stats: ["crit","mastery"] },
@@ -114,6 +115,8 @@ export var ALTS = [
   { forSlot: "trinket", id: 158367, source: "Temple of Sethraliss", stats: [] },
   { forSlot: "trinket", id: 250238, source: "The Blinding Vale", stats: [] },
   { forSlot: "trinket", id: 250259, source: "The Blinding Vale", stats: [] },
+  { forSlot: "trinket", id: 280617, source: "The Unbinding of Kith'ix", stats: [] },
+  { forSlot: "trinket", id: 281215, source: "The Unbinding of Kith'ix", stats: [] },
   { forSlot: "trinket", id: 270160, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 270163, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 270164, source: "The Venomous Abyss", stats: [] },
@@ -173,6 +176,7 @@ export var KNOWN_STATS = {
   271459:["crit","mastery"],271878:["crit"],273776:["crit","haste"],273777:["haste","vers"],
   273781:["crit","haste"],273782:["crit","haste"],273787:["crit","vers"],273792:["crit","haste"],
   273795:[],273796:[],273797:[],275937:[],
-  275938:[],280799:[],281029:["haste","mastery"],281227:[],
+  275938:[],280617:[],280799:[],281029:["haste","mastery"],
+  281215:[],281227:[],281239:["haste","mastery"],
 };
 

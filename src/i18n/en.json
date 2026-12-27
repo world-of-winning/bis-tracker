@@ -75,6 +75,9 @@
         "The Great Vault": "Great Vault",
         "The Venomous Abyss": "Venomous Abyss",
         "The Tidebound Grotto": "Tidebound Grotto",
+        "The Unbinding of Kith'ix": "Unbinding of Kith'ix",
+        "The Labyrinth of Kindo'jan": "Labyrinth",
+        "Kith'ix": "Kith'ix",
         "Ula'tek": "Ula'tek",
         "The Coiled Altar": "Coiled Altar",
         "The Twin Fangs": "Twin Fangs",
@@ -108,7 +111,10 @@
         "The Lost Explorers": "The Lost Explorers",
         "Ula'tek": "Ula'tek",
         "The Venomous Abyss": "The Venomous Abyss",
-        "The Tidebound Grotto": "The Tidebound Grotto"
+        "The Tidebound Grotto": "The Tidebound Grotto",
+        "The Unbinding of Kith'ix": "The Unbinding of Kith'ix",
+        "Kith'ix": "Kith'ix",
+        "The Labyrinth of Kindo'jan": "The Labyrinth of Kindo'jan"
     },
     "dungeonsFull": {
         "Pit of Saron": "Pit of Saron",

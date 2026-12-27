@@ -71,6 +71,7 @@ export var ALTS = [
   { forSlot: "hands", id: 268220, source: "The Venomous Abyss", stats: ["crit","haste"] },
   { forSlot: "hands", id: 251197, source: "The Blinding Vale", stats: ["mastery","vers"] },
   { forSlot: "hands", id: 251221, source: "Voidscar Arena", stats: ["mastery","vers"] },
+  { forSlot: "head", id: 281239, source: "The Unbinding of Kith'ix", stats: ["haste","mastery"] },
   { forSlot: "head", id: 268229, source: "The Venomous Abyss", stats: ["crit","haste"] },
   { forSlot: "head", id: 239050, source: "Kings' Rest", stats: ["haste","vers"] },
   { forSlot: "head", id: 251229, source: "Voidscar Arena", stats: ["crit","mastery"] },
@@ -117,6 +118,7 @@ export var ALTS = [
   { forSlot: "trinket", id: 158367, source: "Temple of Sethraliss", stats: [] },
   { forSlot: "trinket", id: 250238, source: "The Blinding Vale", stats: [] },
   { forSlot: "trinket", id: 250259, source: "The Blinding Vale", stats: [] },
+  { forSlot: "trinket", id: 280617, source: "The Unbinding of Kith'ix", stats: [] },
   { forSlot: "trinket", id: 270160, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 270163, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 270164, source: "The Venomous Abyss", stats: [] },
@@ -174,7 +176,7 @@ export var KNOWN_STATS = {
   271466:["crit","mastery"],271468:["haste","mastery"],271878:["crit"],273649:[],
   273776:["crit","haste"],273777:["haste","vers"],273781:["crit","haste"],273787:["crit","vers"],
   273792:["crit","haste"],273795:[],273796:[],273797:[],
-  275937:[],275938:[],281029:["haste","mastery"],281215:[],
-  281227:[],
+  275937:[],275938:[],280617:[],281029:["haste","mastery"],
+  281215:[],281227:[],281239:["haste","mastery"],
 };
 

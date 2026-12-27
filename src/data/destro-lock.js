@@ -26,12 +26,12 @@ export var BIS = [
   { slot: "wrist", id: 239648, source: "Crafted", stats: [] },
   { slot: "hands", id: 271547, source: "Tier", stats: ["crit","haste"] },
   { slot: "waist", id: 239649, source: "Crafted", stats: [] },
-  { slot: "legs", id: 281235, source: "Kith'Ix", stats: ["crit","mastery"] },
+  { slot: "legs", id: 281235, source: "Kith'ix", stats: ["crit","mastery"] },
   { slot: "feet", id: 268255, source: "The Coiled Altar", stats: ["haste","mastery"] },
   { slot: "finger1", id: 268252, source: "Sszorak", stats: ["crit","haste"] },
-  { slot: "finger2", id: 281029, source: "Kith'Ix", stats: ["haste","mastery"] },
+  { slot: "finger2", id: 281029, source: "Kith'ix", stats: ["haste","mastery"] },
   { slot: "trinket1", id: 270164, source: "The Lost Explorers", stats: [] },
-  { slot: "trinket2", id: 281215, source: "Kith'Ix", stats: [] },
+  { slot: "trinket2", id: 281215, source: "Kith'ix", stats: [] },
 ];
 
 export var MYTHIC = [
@@ -115,6 +115,7 @@ export var ALTS = [
   { forSlot: "trinket", id: 158368, source: "Temple of Sethraliss", stats: [] },
   { forSlot: "trinket", id: 250254, source: "The Blinding Vale", stats: [] },
   { forSlot: "trinket", id: 250259, source: "The Blinding Vale", stats: [] },
+  { forSlot: "trinket", id: 280835, source: "The Unbinding of Kith'ix", stats: [] },
   { forSlot: "trinket", id: 270161, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 270162, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 270170, source: "The Venomous Abyss", stats: [] },
@@ -129,6 +130,7 @@ export var ALTS = [
   { forSlot: "weapon", id: 251188, source: "The Blinding Vale", stats: ["haste","mastery"] },
   { forSlot: "weapon", id: 251191, source: "The Blinding Vale", stats: ["haste","mastery"] },
   { forSlot: "weapon", id: 268263, source: "The Tidebound Grotto", stats: ["crit","mastery"] },
+  { forSlot: "weapon", id: 281056, source: "The Unbinding of Kith'ix", stats: ["crit","mastery"] },
   { forSlot: "weapon", id: 268197, source: "The Venomous Abyss", stats: ["haste","mastery"] },
   { forSlot: "weapon", id: 268203, source: "The Venomous Abyss", stats: ["crit","mastery"] },
   { forSlot: "weapon", id: 268211, source: "The Venomous Abyss", stats: ["haste","mastery"] },
@@ -174,6 +176,7 @@ export var KNOWN_STATS = {
   273649:[],273773:["crit","mastery"],273778:["haste","mastery"],273779:["crit","haste"],
   273781:["crit","haste"],273785:["haste","mastery"],273786:["crit","haste"],273792:["crit","haste"],
   273794:[],273796:[],275937:[],275938:[],
-  281029:["haste","mastery"],281215:[],281227:[],281235:["crit","mastery"],
+  280835:[],281029:["haste","mastery"],281056:["crit","mastery"],281215:[],
+  281227:[],281235:["crit","mastery"],
 };
 

@@ -19,11 +19,12 @@ export var DUNGEONS = {
 // in it and nothing in the data marks which one is current — DisplaySeasonID is 0
 // on 23,902 of its 23,978 rows, and JournalInstance carries no season at all.
 //
-// A season runs more than one. This one runs two: the Vaults of Atal'Utek hold
-// The Venomous Abyss, and The Tidebound Grotto sits beneath the same waves with
-// Nymrissa Wavecaller in it. Both hand over gear at ilvl 334, the Myth cap in
-// TIERS below, and both publishers name items from both. Holding one name meant
-// a whole boss's loot could never become an alt.
+// A season runs more than one, and can gain one partway through. This one opened
+// with two: the Vaults of Atal'Utek hold The Venomous Abyss, and The Tidebound
+// Grotto sits beneath the same waves with Nymrissa Wavecaller in it. Patch 12.1.5
+// added The Unbinding of Kith'ix, a single boss. All three hand over gear at ilvl
+// 334, the Myth cap in TIERS below, and both publishers name items from all three.
+// Holding one name meant a whole boss's loot could never become an alt.
 //
 // Sporefall is the nearest thing left out, deliberately: its gear tops out at
 // 298, it sits in Harandar rather than Atal'Utek, and no guide picks anything
@@ -35,7 +36,15 @@ export var DUNGEONS = {
 // cross-check this constant and warn on a mismatch.
 //
 // Season swap: update this alongside DUNGEONS, before running the pipeline.
-export var CURRENT_RAIDS = ["The Venomous Abyss", "The Tidebound Grotto"];
+export var CURRENT_RAIDS = [
+  "The Venomous Abyss",
+  "The Tidebound Grotto",
+  "The Unbinding of Kith'ix",
+];
+
+// The megadelve added in 12.1.5. It is neither a dungeon nor a raid: a BiS row
+// naming it means a Myth-track piece bought there with Mythical Soul Fragments.
+export var LABYRINTH = "The Labyrinth of Kindo'jan";
 
 // hidden: graded like any other track, but never offered as a target.
 export var TIERS = [

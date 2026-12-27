@@ -85,7 +85,10 @@
         "Catalyst": "Catalyst",
         "Rotmire": "Rottmoor",
         "The Venomous Abyss": "Abgrund",
-        "The Tidebound Grotto": "Grotte"
+        "The Tidebound Grotto": "Grotte",
+        "The Unbinding of Kith'ix": "Die Entfesslung von Kith'ix",
+        "Kith'ix": "Kith'ix",
+        "The Labyrinth of Kindo'jan": "Das Labyrinth von Kindo'jan"
     },
     "sourcesFull": {
         "Midnight Falls": "Anbruch der Mitternacht",
@@ -108,7 +111,10 @@
         "The Lost Explorers": "Die verirrten Entdecker",
         "Ula'tek": "Ula'tek",
         "The Venomous Abyss": "Der Giftige Abgrund",
-        "The Tidebound Grotto": "Die Gezeitengebundene Grotte"
+        "The Tidebound Grotto": "Die Gezeitengebundene Grotte",
+        "The Unbinding of Kith'ix": "Die Entfesslung von Kith'ix",
+        "Kith'ix": "Kith'ix",
+        "The Labyrinth of Kindo'jan": "Das Labyrinth von Kindo'jan"
     },
     "dungeonsFull": {
         "Pit of Saron": "Grube von Saron",

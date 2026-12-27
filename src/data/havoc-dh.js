@@ -92,6 +92,7 @@ export var ALTS = [
   { forSlot: "ring", id: 273792, source: "Altar of Fangs", stats: ["crit","haste"] },
   { forSlot: "ring", id: 268252, source: "The Venomous Abyss", stats: ["crit","haste"] },
   { forSlot: "ring", id: 251148, source: "Den of Nalorakk", stats: ["crit","vers"] },
+  { forSlot: "ring", id: 281029, source: "The Unbinding of Kith'ix", stats: ["haste","mastery"] },
   { forSlot: "ring", id: 252258, source: "Voidscar Arena", stats: ["haste","mastery"] },
   { forSlot: "ring", id: 162544, source: "Temple of Sethraliss", stats: ["mastery","vers"] },
   { forSlot: "ring", id: 251194, source: "The Blinding Vale", stats: ["mastery","vers"] },
@@ -118,6 +119,8 @@ export var ALTS = [
   { forSlot: "trinket", id: 158374, source: "Temple of Sethraliss", stats: [] },
   { forSlot: "trinket", id: 250214, source: "The Blinding Vale", stats: [] },
   { forSlot: "trinket", id: 250259, source: "The Blinding Vale", stats: [] },
+  { forSlot: "trinket", id: 280617, source: "The Unbinding of Kith'ix", stats: [] },
+  { forSlot: "trinket", id: 281215, source: "The Unbinding of Kith'ix", stats: [] },
   { forSlot: "trinket", id: 270160, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 270164, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 270165, source: "The Venomous Abyss", stats: [] },
@@ -184,6 +187,7 @@ export var KNOWN_STATS = {
   271538:["crit","mastery"],271875:["haste"],273774:["crit","vers"],273781:["crit","haste"],
   273791:["crit","haste"],273792:["crit","haste"],273793:["mastery","vers"],273796:[],
   273797:[],275070:["crit","haste"],275937:[],275938:[],
-  281227:[],281236:["crit","haste"],
+  280617:[],281029:["haste","mastery"],281215:[],281227:[],
+  281236:["crit","haste"],
 };
 

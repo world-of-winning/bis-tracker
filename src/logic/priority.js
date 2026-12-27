@@ -1,4 +1,4 @@
-import { CRAFTED_ILVL, DUNGEONS, FARMING_DIFFICULTY, TIERS, resolveSlots } from '../data/shared.js';
+import { CRAFTED_ILVL, DUNGEONS, FARMING_DIFFICULTY, LABYRINTH, TIERS, resolveSlots } from '../data/shared.js';
 import { scoreStats } from './matching.js';
 
 export function getSource(item) { return item.source; }
@@ -16,6 +16,7 @@ export function acquisitionPath(source) {
   if (Object.prototype.hasOwnProperty.call(DUNGEONS, source)) return "dungeon";
   if (source === "Crafted") return "crafted";
   if (source === "Catalyst") return "catalyst";
+  if (source === LABYRINTH) return "labyrinth";
   return "raid";
 }
 
@@ -64,6 +65,8 @@ function pathGrade(path, plan) {
   // rather than at the top of a track, so it is stated as an item level and
   // wears the track that band belongs to.
   if (path === "crafted") return { key: "crafted", max: CRAFTED_ILVL, tooltipBonus: TIERS[targetTierIdx(CRAFTED_ILVL)].tooltipBonus };
+  // The fragments buy Myth gear whatever keys or raid the player runs.
+  if (path === "labyrinth") return tierByKey("myth");
   if (path === "dungeon") return notchGrade("mplus", plan.mplus);
   if (path === "raid") return notchGrade("raid", plan.raid);
   // The catalyst converts an item the player already holds, so it is worth

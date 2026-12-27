@@ -114,6 +114,8 @@ export var ALTS = [
   { forSlot: "trinket", id: 158367, source: "Temple of Sethraliss", stats: [] },
   { forSlot: "trinket", id: 250238, source: "The Blinding Vale", stats: [] },
   { forSlot: "trinket", id: 250259, source: "The Blinding Vale", stats: [] },
+  { forSlot: "trinket", id: 280617, source: "The Unbinding of Kith'ix", stats: [] },
+  { forSlot: "trinket", id: 281215, source: "The Unbinding of Kith'ix", stats: [] },
   { forSlot: "trinket", id: 270160, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 270163, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 270164, source: "The Venomous Abyss", stats: [] },
@@ -168,6 +170,7 @@ export var KNOWN_STATS = {
   271457:["crit","haste"],271459:["crit","mastery"],271878:["crit"],273776:["crit","haste"],
   273777:["haste","vers"],273781:["crit","haste"],273787:["crit","vers"],273792:["crit","haste"],
   273795:[],273796:[],273797:[],275937:[],
-  275938:[],281029:["haste","mastery"],281227:[],281239:["haste","mastery"],
+  275938:[],280617:[],281029:["haste","mastery"],281215:[],
+  281227:[],281239:["haste","mastery"],
 };
 

@@ -31,6 +31,10 @@ describe("acquisitionPath", () => {
         expect(acquisitionPath("Catalyst")).toBe("catalyst");
     });
 
+    it("keeps the labyrinth off the raid path", () => {
+        expect(acquisitionPath("The Labyrinth of Kindo'jan")).toBe("labyrinth");
+    });
+
     // Raid drops are filed under the boss that drops them, and a tier piece
     // under the set it belongs to. Both come out of the raid.
     it("sends a raid boss and a tier token down the raid path", () => {
@@ -68,6 +72,11 @@ describe("dropIlvl", () => {
         expect(dropIlvl(item("Crafted"), KEYS_LOW)).toBe(CRAFTED_ILVL);
         expect(dropIlvl(item("Crafted"), BOTH)).toBe(CRAFTED_ILVL);
         expect(CRAFTED_ILVL).toBe(331);
+    });
+
+    it("gives a labyrinth item the Myth ceiling, whatever the player runs", () => {
+        expect(dropIlvl(item("The Labyrinth of Kindo'jan"), KEYS_LOW)).toBe(MYTH);
+        expect(dropIlvl(item("The Labyrinth of Kindo'jan"), HEROIC)).toBe(MYTH);
     });
 
     // The catalyst converts an item the player already has, so it is worth
