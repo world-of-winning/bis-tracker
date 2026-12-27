@@ -18,11 +18,11 @@ export var THEME = {
 export var BIS = [
   { slot: "main_hand", id: 268209, source: "The Coiled Altar", stats: ["haste","mastery"] },
   { slot: "off_hand", id: 237840, source: "Crafted", stats: [] },
-  { slot: "head", id: 271875, source: "Ula'tek", stats: ["haste"] },
+  { slot: "head", id: 271537, source: "Tier", stats: ["crit","mastery"], originalItemId: 271875 },
   { slot: "neck", id: 268265, source: "Ula'tek", stats: ["crit","haste","mastery","vers"] },
   { slot: "shoulder", id: 271535, source: "Tier", stats: ["crit","vers"], originalItemId: 268246 },
   { slot: "back", id: 268253, source: "The Coiled Altar", stats: ["haste","mastery"] },
-  { slot: "chest", id: 271540, source: "Tier", stats: ["haste","vers"], originalItemId: 239048 },
+  { slot: "chest", id: 281236, source: "Kith'ix", stats: ["crit","haste"] },
   { slot: "wrist", id: 244576, source: "Crafted", stats: [] },
   { slot: "hands", id: 271538, source: "Tier", stats: ["crit","mastery"] },
   { slot: "waist", id: 268256, source: "The Coiled Altar", stats: ["haste","mastery"] },
@@ -31,7 +31,7 @@ export var BIS = [
   { slot: "finger1", id: 251136, source: "Murder Row", stats: ["crit","mastery"] },
   { slot: "finger2", id: 158366, source: "Temple of Sethraliss", stats: ["crit","mastery"] },
   { slot: "trinket1", id: 270173, source: "The Coiled Altar", stats: [] },
-  { slot: "trinket2", id: 270168, source: "Ula'tek", stats: ["mastery"] },
+  { slot: "trinket2", id: 270175, source: "Ula'tek", stats: ["crit"] },
 ];
 
 export var MYTHIC = [
@@ -75,6 +75,7 @@ export var ALTS = [
   { forSlot: "head", id: 251140, source: "Murder Row", stats: ["haste","mastery"] },
   { forSlot: "head", id: 193751, source: "Ruby Life Pools", stats: ["crit","vers"] },
   { forSlot: "head", id: 268219, source: "The Venomous Abyss", stats: ["mastery","vers"] },
+  { forSlot: "head", id: 271875, source: "The Venomous Abyss", stats: ["haste"] },
   { forSlot: "head", id: 275937, source: "The Venomous Abyss", stats: [] },
   { forSlot: "head", id: 275938, source: "The Venomous Abyss", stats: [] },
   { forSlot: "head", id: 281227, source: "The Venomous Abyss", stats: [] },
@@ -102,7 +103,7 @@ export var ALTS = [
   { forSlot: "trinket", id: 250229, source: "Den of Nalorakk", stats: ["crit"] },
   { forSlot: "trinket", id: 193748, source: "Ruby Life Pools", stats: ["crit"] },
   { forSlot: "trinket", id: 270171, source: "The Venomous Abyss", stats: ["crit"] },
-  { forSlot: "trinket", id: 270175, source: "The Venomous Abyss", stats: ["crit"] },
+  { forSlot: "trinket", id: 270168, source: "The Venomous Abyss", stats: ["mastery"] },
   { forSlot: "trinket", id: 270174, source: "The Venomous Abyss", stats: ["mastery"] },
   { forSlot: "trinket", id: 193762, source: "Ruby Life Pools", stats: ["haste"] },
   { forSlot: "trinket", id: 270167, source: "The Tidebound Grotto", stats: ["haste"] },
@@ -179,10 +180,10 @@ export var KNOWN_STATS = {
   270160:[],270164:[],270165:[],270166:[],
   270167:["haste"],270168:["mastery"],270169:["haste"],270171:["crit"],
   270173:[],270174:["mastery"],270175:["crit"],270930:["crit","haste"],
-  271093:["crit"],271535:["crit","vers"],271536:["crit","mastery"],271538:["crit","mastery"],
-  271540:["haste","vers"],271875:["haste"],273774:["crit","vers"],273781:["crit","haste"],
+  271093:["crit"],271535:["crit","vers"],271536:["crit","mastery"],271537:["crit","mastery"],
+  271538:["crit","mastery"],271875:["haste"],273774:["crit","vers"],273781:["crit","haste"],
   273791:["crit","haste"],273792:["crit","haste"],273793:["mastery","vers"],273796:[],
   273797:[],275070:["crit","haste"],275937:[],275938:[],
-  281227:[],
+  281227:[],281236:["crit","haste"],
 };
 

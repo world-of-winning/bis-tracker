@@ -24,13 +24,13 @@ export var BIS = [
   { slot: "back", id: 268253, source: "The Coiled Altar", stats: ["haste","mastery"] },
   { slot: "chest", id: 271486, source: "Tier", stats: ["crit","haste"] },
   { slot: "wrist", id: 244584, source: "Crafted", stats: [] },
-  { slot: "hands", id: 271484, source: "Tier", stats: ["crit","mastery"] },
+  { slot: "hands", id: 271484, source: "Tier", stats: ["crit","mastery"], originalItemId: 281238 },
   { slot: "waist", id: 268254, source: "Vashnik the Malignant", stats: ["haste","mastery"] },
   { slot: "legs", id: 271482, source: "Tier", stats: ["haste","vers"] },
   { slot: "feet", id: 244577, source: "Crafted", stats: [] },
   { slot: "finger1", id: 268249, source: "Vashnik the Malignant", stats: ["crit","mastery"] },
   { slot: "finger2", id: 252258, source: "Voidscar Arena", stats: ["haste","mastery"] },
-  { slot: "trinket1", id: 270164, source: "The Lost Explorers", stats: [] },
+  { slot: "trinket1", id: 281215, source: "The Unbinding of Kith'ix", stats: [] },
   { slot: "trinket2", id: 273796, source: "Altar of Fangs", stats: [] },
 ];
 
@@ -119,6 +119,7 @@ export var ALTS = [
   { forSlot: "trinket", id: 250214, source: "The Blinding Vale", stats: [] },
   { forSlot: "trinket", id: 250259, source: "The Blinding Vale", stats: [] },
   { forSlot: "trinket", id: 270160, source: "The Venomous Abyss", stats: [] },
+  { forSlot: "trinket", id: 270164, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 270165, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 270166, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 270173, source: "The Venomous Abyss", stats: [] },
@@ -183,6 +184,6 @@ export var KNOWN_STATS = {
   271484:["crit","mastery"],271486:["crit","haste"],271876:["mastery"],273649:[],
   273775:["mastery","vers"],273778:["haste","mastery"],273781:["crit","haste"],273789:["crit","haste"],
   273792:["crit","haste"],273796:[],273797:[],275070:["crit","haste"],
-  275937:[],275938:[],281227:[],
+  275937:[],275938:[],281215:[],281227:[],
 };
 

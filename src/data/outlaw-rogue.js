@@ -22,7 +22,7 @@ export var BIS = [
   { slot: "neck", id: 268265, source: "Ula'tek", stats: ["crit","haste","mastery","vers"] },
   { slot: "shoulder", id: 271508, source: "Tier", stats: ["haste","vers"] },
   { slot: "back", id: 268248, source: "Nek'zali the Soulcoiler", stats: ["crit","vers"] },
-  { slot: "chest", id: 271513, source: "Tier", stats: ["haste","vers"] },
+  { slot: "chest", id: 271513, source: "Tier", stats: ["haste","vers"], originalItemId: 281236 },
   { slot: "wrist", id: 268240, source: "Nek'zali the Soulcoiler", stats: ["crit","haste"] },
   { slot: "hands", id: 271511, source: "Tier", stats: ["crit","mastery"], originalItemId: 251124 },
   { slot: "waist", id: 244573, source: "Crafted", stats: [] },

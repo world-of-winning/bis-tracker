@@ -17,7 +17,7 @@ export var THEME = {
 
 export var BIS = [
   { slot: "main_hand", id: 268213, source: "The Coiled Altar", stats: ["crit","mastery"] },
-  { slot: "head", id: 271474, source: "Tier", stats: ["crit","mastery"], originalItemId: 268229 },
+  { slot: "head", id: 271474, source: "Tier", stats: ["crit","mastery"], originalItemId: 281239 },
   { slot: "neck", id: 268265, source: "Ula'tek", stats: ["crit","haste","mastery","vers"] },
   { slot: "shoulder", id: 271472, source: "Tier", stats: ["haste","vers"], originalItemId: 239037 },
   { slot: "back", id: 268253, source: "The Coiled Altar", stats: ["haste","mastery"] },
@@ -28,7 +28,7 @@ export var BIS = [
   { slot: "legs", id: 271878, source: "Ula'tek", stats: ["crit"] },
   { slot: "feet", id: 273777, source: "Altar of Fangs", stats: ["haste","vers"] },
   { slot: "finger1", id: 240949, source: "Crafted", stats: [] },
-  { slot: "finger2", id: 159459, source: "Kings' Rest", stats: ["haste","vers"] },
+  { slot: "finger2", id: 281029, source: "Kith'ix", stats: ["haste","mastery"] },
   { slot: "trinket1", id: 270175, source: "Ula'tek", stats: ["crit"] },
   { slot: "trinket2", id: 270173, source: "The Coiled Altar", stats: [] },
 ];
@@ -165,6 +165,7 @@ export var KNOWN_STATS = {
   271474:["crit","mastery"],271475:["crit","mastery"],271477:["crit","mastery"],271878:["crit"],
   273776:["crit","haste"],273777:["haste","vers"],273781:["crit","haste"],273782:["crit","haste"],
   273787:["crit","vers"],273792:["crit","haste"],273795:[],273796:[],
-  273797:[],275937:[],275938:[],281227:[],
+  273797:[],275937:[],275938:[],281029:["haste","mastery"],
+  281227:[],
 };
 

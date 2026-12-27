@@ -27,8 +27,8 @@ export var BIS = [
   { slot: "waist", id: 268259, source: "The Coiled Altar", stats: ["crit","mastery"] },
   { slot: "legs", id: 271878, source: "Ula'tek", stats: ["crit"] },
   { slot: "feet", id: 237828, source: "Crafted", stats: [] },
-  { slot: "finger1", id: 268249, source: "Vashnik the Malignant", stats: ["crit","mastery"] },
-  { slot: "finger2", id: 252258, source: "Voidscar Arena", stats: ["haste","mastery"] },
+  { slot: "finger1", id: 281029, source: "Kyth'ix", stats: ["haste","mastery"] },
+  { slot: "finger2", id: 273792, source: "Altar of Fangs", stats: ["crit","haste"] },
   { slot: "trinket1", id: 270175, source: "Ula'tek", stats: ["crit"] },
   { slot: "trinket2", id: 270173, source: "The Coiled Altar", stats: [] },
 ];
@@ -85,8 +85,10 @@ export var ALTS = [
   { forSlot: "neck", id: 251142, source: "Murder Row", stats: ["haste","mastery"] },
   { forSlot: "neck", id: 268251, source: "The Venomous Abyss", stats: ["haste","mastery"] },
   { forSlot: "ring", id: 251136, source: "Murder Row", stats: ["crit","mastery"] },
+  { forSlot: "ring", id: 268249, source: "The Venomous Abyss", stats: ["crit","mastery"] },
   { forSlot: "ring", id: 268252, source: "The Venomous Abyss", stats: ["crit","haste"] },
   { forSlot: "ring", id: 251148, source: "Den of Nalorakk", stats: ["crit","vers"] },
+  { forSlot: "ring", id: 252258, source: "Voidscar Arena", stats: ["haste","mastery"] },
   { forSlot: "ring", id: 162544, source: "Temple of Sethraliss", stats: ["mastery","vers"] },
   { forSlot: "ring", id: 251194, source: "The Blinding Vale", stats: ["mastery","vers"] },
   { forSlot: "ring", id: 159459, source: "Kings' Rest", stats: ["haste","vers"] },
@@ -163,6 +165,7 @@ export var KNOWN_STATS = {
   271474:["crit","mastery"],271475:["crit","mastery"],271477:["crit","mastery"],271878:["crit"],
   273776:["crit","haste"],273777:["haste","vers"],273781:["crit","haste"],273782:["crit","haste"],
   273787:["crit","vers"],273792:["crit","haste"],273795:[],273796:[],
-  273797:[],275937:[],275938:[],281227:[],
+  273797:[],275937:[],275938:[],281029:["haste","mastery"],
+  281227:[],
 };
 

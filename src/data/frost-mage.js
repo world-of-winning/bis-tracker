@@ -26,12 +26,12 @@ export var BIS = [
   { slot: "wrist", id: 239648, source: "Crafted", stats: [] },
   { slot: "hands", id: 271565, source: "Tier", stats: ["haste","mastery"], originalItemId: 268243 },
   { slot: "waist", id: 239649, source: "Crafted", stats: [] },
-  { slot: "legs", id: 271563, source: "Tier", stats: ["crit","vers"], originalItemId: 159234 },
+  { slot: "legs", id: 271563, source: "Tier", stats: ["crit","vers"], originalItemId: 281235 },
   { slot: "feet", id: 268255, source: "The Coiled Altar", stats: ["haste","mastery"] },
-  { slot: "finger1", id: 268249, source: "Vashnik the Malignant", stats: ["crit","mastery"] },
-  { slot: "finger2", id: 158366, source: "Temple of Sethraliss", stats: ["crit","mastery"] },
+  { slot: "finger1", id: 281029, source: "Kith'ix", stats: ["haste","mastery"] },
+  { slot: "finger2", id: 268252, source: "Sszorak", stats: ["crit","haste"] },
   { slot: "trinket1", id: 270164, source: "The Lost Explorers", stats: [] },
-  { slot: "trinket2", id: 270167, source: "Nymrissa Wavecaller", stats: ["haste"] },
+  { slot: "trinket2", id: 281215, source: "Kith'ix", stats: [] },
 ];
 
 export var MYTHIC = [
@@ -85,11 +85,11 @@ export var ALTS = [
   { forSlot: "neck", id: 273781, source: "Altar of Fangs", stats: ["crit","haste"] },
   { forSlot: "neck", id: 251173, source: "Den of Nalorakk", stats: ["crit","haste"] },
   { forSlot: "neck", id: 268250, source: "The Venomous Abyss", stats: ["crit","haste"] },
+  { forSlot: "ring", id: 268249, source: "The Venomous Abyss", stats: ["crit","mastery"] },
   { forSlot: "ring", id: 252258, source: "Voidscar Arena", stats: ["haste","mastery"] },
   { forSlot: "ring", id: 273792, source: "Altar of Fangs", stats: ["crit","haste"] },
   { forSlot: "ring", id: 162544, source: "Temple of Sethraliss", stats: ["mastery","vers"] },
   { forSlot: "ring", id: 251194, source: "The Blinding Vale", stats: ["mastery","vers"] },
-  { forSlot: "ring", id: 268252, source: "The Venomous Abyss", stats: ["crit","haste"] },
   { forSlot: "ring", id: 251148, source: "Den of Nalorakk", stats: ["crit","vers"] },
   { forSlot: "ring", id: 159459, source: "Kings' Rest", stats: ["haste","vers"] },
   { forSlot: "ring", id: 268266, source: "The Tidebound Grotto", stats: ["haste","vers"] },
@@ -103,6 +103,7 @@ export var ALTS = [
   { forSlot: "trinket", id: 270171, source: "The Venomous Abyss", stats: ["crit"] },
   { forSlot: "trinket", id: 270175, source: "The Venomous Abyss", stats: ["crit"] },
   { forSlot: "trinket", id: 193762, source: "Ruby Life Pools", stats: ["haste"] },
+  { forSlot: "trinket", id: 270167, source: "The Tidebound Grotto", stats: ["haste"] },
   { forSlot: "trinket", id: 270169, source: "The Venomous Abyss", stats: ["haste"] },
   { forSlot: "trinket", id: 273794, source: "Altar of Fangs", stats: [] },
   { forSlot: "trinket", id: 273796, source: "Altar of Fangs", stats: [] },
@@ -174,6 +175,7 @@ export var KNOWN_STATS = {
   271567:["crit","haste"],271681:["crit","mastery"],271874:["mastery"],273649:[],
   273773:["crit","mastery"],273778:["haste","mastery"],273779:["crit","haste"],273781:["crit","haste"],
   273785:["haste","mastery"],273786:["crit","haste"],273792:["crit","haste"],273794:[],
-  273796:[],275937:[],275938:[],281227:[],
+  273796:[],275937:[],275938:[],281029:["haste","mastery"],
+  281215:[],281227:[],
 };
 

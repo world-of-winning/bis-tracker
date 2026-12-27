@@ -18,7 +18,7 @@ export var THEME = {
 export var BIS = [
   { slot: "main_hand", id: 268209, source: "The Coiled Altar", stats: ["haste","mastery"] },
   { slot: "off_hand", id: 268196, source: "The Lost Explorers", stats: ["crit","haste"] },
-  { slot: "head", id: 271456, source: "Tier", stats: ["crit","haste"] },
+  { slot: "head", id: 281239, source: "Kith'ix", stats: ["haste","mastery"] },
   { slot: "neck", id: 268265, source: "Ula'tek", stats: ["crit","haste","mastery","vers"] },
   { slot: "shoulder", id: 271454, source: "Tier", stats: ["crit","mastery"] },
   { slot: "back", id: 268253, source: "The Coiled Altar", stats: ["haste","mastery"] },
@@ -29,7 +29,7 @@ export var BIS = [
   { slot: "legs", id: 271878, source: "Ula'tek", stats: ["crit"] },
   { slot: "feet", id: 237828, source: "Crafted", stats: [] },
   { slot: "finger1", id: 268252, source: "Sszorak", stats: ["crit","haste"] },
-  { slot: "finger2", id: 268249, source: "Vashnik the Malignant", stats: ["crit","mastery"] },
+  { slot: "finger2", id: 281029, source: "Kith'ix", stats: ["haste","mastery"] },
   { slot: "trinket1", id: 270173, source: "The Coiled Altar", stats: [] },
   { slot: "trinket2", id: 270175, source: "Ula'tek", stats: ["crit"] },
 ];
@@ -90,6 +90,7 @@ export var ALTS = [
   { forSlot: "ring", id: 159459, source: "Kings' Rest", stats: ["haste","vers"] },
   { forSlot: "ring", id: 158366, source: "Temple of Sethraliss", stats: ["crit","mastery"] },
   { forSlot: "ring", id: 268266, source: "The Tidebound Grotto", stats: ["haste","vers"] },
+  { forSlot: "ring", id: 268249, source: "The Venomous Abyss", stats: ["crit","mastery"] },
   { forSlot: "ring", id: 251148, source: "Den of Nalorakk", stats: ["crit","vers"] },
   { forSlot: "ring", id: 162544, source: "Temple of Sethraliss", stats: ["mastery","vers"] },
   { forSlot: "ring", id: 251194, source: "The Blinding Vale", stats: ["mastery","vers"] },
@@ -164,9 +165,9 @@ export var KNOWN_STATS = {
   270160:[],270163:[],270164:[],270165:[],
   270167:["haste"],270168:["mastery"],270169:["haste"],270171:["crit"],
   270173:[],270174:["mastery"],270175:["crit"],271454:["crit","mastery"],
-  271456:["crit","haste"],271457:["crit","haste"],271459:["crit","mastery"],271878:["crit"],
-  273776:["crit","haste"],273777:["haste","vers"],273781:["crit","haste"],273787:["crit","vers"],
-  273792:["crit","haste"],273795:[],273796:[],273797:[],
-  275937:[],275938:[],281227:[],
+  271457:["crit","haste"],271459:["crit","mastery"],271878:["crit"],273776:["crit","haste"],
+  273777:["haste","vers"],273781:["crit","haste"],273787:["crit","vers"],273792:["crit","haste"],
+  273795:[],273796:[],273797:[],275937:[],
+  275938:[],281029:["haste","mastery"],281227:[],281239:["haste","mastery"],
 };
 

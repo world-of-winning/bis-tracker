@@ -30,7 +30,7 @@ export var BIS = [
   { slot: "feet", id: 251153, source: "Den of Nalorakk", stats: ["crit","haste"] },
   { slot: "finger1", id: 268252, source: "Sszorak", stats: ["crit","haste"] },
   { slot: "finger2", id: 159459, source: "Kings' Rest", stats: ["haste","vers"] },
-  { slot: "trinket1", id: 270164, source: "The Lost Explorers", stats: [] },
+  { slot: "trinket1", id: 281215, source: "The Unbinding of Kith'ix", stats: [] },
   { slot: "trinket2", id: 270175, source: "Ula'tek", stats: ["crit"] },
 ];
 
@@ -117,6 +117,7 @@ export var ALTS = [
   { forSlot: "trinket", id: 250214, source: "The Blinding Vale", stats: [] },
   { forSlot: "trinket", id: 250259, source: "The Blinding Vale", stats: [] },
   { forSlot: "trinket", id: 270160, source: "The Venomous Abyss", stats: [] },
+  { forSlot: "trinket", id: 270164, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 270165, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 270166, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 270173, source: "The Venomous Abyss", stats: [] },
@@ -183,6 +184,6 @@ export var KNOWN_STATS = {
   271540:["haste","vers"],271875:["haste"],273774:["crit","vers"],273781:["crit","haste"],
   273791:["crit","haste"],273792:["crit","haste"],273793:["mastery","vers"],273796:[],
   273797:[],275070:["crit","haste"],275937:[],275938:[],
-  281227:[],
+  281215:[],281227:[],
 };
 

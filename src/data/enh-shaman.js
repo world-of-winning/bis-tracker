@@ -18,17 +18,17 @@ export var THEME = {
 export var BIS = [
   { slot: "main_hand", id: 268209, source: "The Coiled Altar", stats: ["haste","mastery"] },
   { slot: "off_hand", id: 237850, source: "Crafted", stats: [] },
-  { slot: "head", id: 271483, source: "Tier", stats: ["crit","haste"], originalItemId: 251220 },
+  { slot: "head", id: 271483, source: "Tier", stats: ["crit","haste"] },
   { slot: "neck", id: 268265, source: "Ula'tek", stats: ["crit","haste","mastery","vers"] },
   { slot: "shoulder", id: 271481, source: "Tier", stats: ["crit","mastery"], originalItemId: 268231 },
   { slot: "back", id: 268253, source: "The Coiled Altar", stats: ["haste","mastery"] },
   { slot: "chest", id: 271486, source: "Tier", stats: ["crit","haste"], originalItemId: 271876 },
   { slot: "wrist", id: 244584, source: "Crafted", stats: [] },
-  { slot: "hands", id: 271484, source: "Tier", stats: ["crit","mastery"] },
+  { slot: "hands", id: 271484, source: "Tier", stats: ["crit","mastery"], originalItemId: 281238 },
   { slot: "waist", id: 268254, source: "Vashnik the Malignant", stats: ["haste","mastery"] },
   { slot: "legs", id: 271482, source: "Tier", stats: ["haste","vers"], originalItemId: 268237 },
   { slot: "feet", id: 268258, source: "The Lost Explorers", stats: ["crit","mastery"] },
-  { slot: "finger1", id: 273792, source: "Altar of Fangs", stats: ["crit","haste"] },
+  { slot: "finger1", id: 281029, source: "Kith'ix", stats: ["haste","mastery"] },
   { slot: "finger2", id: 268252, source: "Sszorak", stats: ["crit","haste"] },
   { slot: "trinket1", id: 270175, source: "Ula'tek", stats: ["crit"] },
   { slot: "trinket2", id: 270173, source: "The Coiled Altar", stats: [] },
@@ -178,6 +178,6 @@ export var KNOWN_STATS = {
   271483:["crit","haste"],271484:["crit","mastery"],271486:["crit","haste"],271876:["mastery"],
   273775:["mastery","vers"],273781:["crit","haste"],273789:["crit","haste"],273792:["crit","haste"],
   273796:[],273797:[],275070:["crit","haste"],275937:[],
-  275938:[],281227:[],
+  275938:[],281029:["haste","mastery"],281227:[],
 };
 
