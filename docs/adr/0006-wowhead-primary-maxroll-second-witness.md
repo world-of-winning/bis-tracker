@@ -150,3 +150,11 @@ season does not run. Kept, it is a farming order that cannot be filled; dropped,
 simply has no Mythic+ recommendation, which is what a lagging guide actually offers. The
 same check disqualifies the data file as a fallback for such a row, or the run writes the
 item back and the next run offers it as its own justification.
+
+## Amendment, 2026-12-28: browser headers now draw the challenge
+
+The "Requests carry browser headers" decision no longer holds. Wowhead's edge answers that
+header set with an AWS WAF challenge, `202` and a script in place of the guide, and answers
+Node's default headers with the full page. The headers are gone. Since `202` passes
+`res.ok`, the first challenge page was cached as a guide; a page now counts only if it has a
+guide body, both when fetched and when read back from the cache.
