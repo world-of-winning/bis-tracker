@@ -2,8 +2,8 @@
  * Reading a Wowhead BiS guide page.
  *
  * Everything here is a pure function over text. Fetching, caching and the
- * page check live outside, the way priority-groups
- * keeps its derivation clear of the network.
+ * page check live outside, the way priority-groups keeps its derivation clear
+ * of the network.
  *
  * The page arrives fully rendered: the guide body is a JSON-escaped JS string
  * literal holding Wowhead's own BBCode, and every gear cell names its item by
