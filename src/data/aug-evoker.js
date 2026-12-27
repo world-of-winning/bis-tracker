@@ -19,19 +19,19 @@ export var BIS = [
   { slot: "main_hand", id: 271092, source: "Ula'tek", stats: ["haste"] },
   { slot: "off_hand", id: 268197, source: "Entombed Sentinels", stats: ["haste","mastery"] },
   { slot: "head", id: 271501, source: "Tier", stats: ["haste","vers"], originalItemId: 239035 },
-  { slot: "neck", id: 268265, source: "Ula'tek", stats: ["crit","haste","mastery","vers"] },
+  { slot: "neck", id: 268251, source: "The Twin Fangs", stats: ["haste","mastery"] },
   { slot: "shoulder", id: 271499, source: "Tier", stats: ["crit","vers"], originalItemId: 268231 },
   { slot: "back", id: 268253, source: "The Coiled Altar", stats: ["haste","mastery"] },
   { slot: "chest", id: 271504, source: "Tier", stats: ["crit","mastery"], originalItemId: 271876 },
   { slot: "wrist", id: 244584, source: "Crafted", stats: [] },
-  { slot: "hands", id: 271502, source: "Tier", stats: ["haste","mastery"], originalItemId: 193752 },
+  { slot: "hands", id: 271502, source: "Tier", stats: ["haste","mastery"], originalItemId: 281238 },
   { slot: "waist", id: 244581, source: "Crafted", stats: [] },
   { slot: "legs", id: 271500, source: "Tier", stats: ["crit","haste"], originalItemId: 268237 },
   { slot: "feet", id: 268233, source: "Sszorak", stats: ["haste","mastery"] },
   { slot: "finger1", id: 268249, source: "Vashnik the Malignant", stats: ["crit","mastery"] },
-  { slot: "finger2", id: 158366, source: "Temple of Sethraliss", stats: ["crit","mastery"] },
+  { slot: "finger2", id: 281029, source: "Kith'ix", stats: ["haste","mastery"] },
   { slot: "trinket1", id: 270168, source: "Ula'tek", stats: ["mastery"] },
-  { slot: "trinket2", id: 250224, source: "Voidscar Arena", stats: [] },
+  { slot: "trinket2", id: 281215, source: "Kith'ix", stats: [] },
 ];
 
 export var MYTHIC = [
@@ -81,8 +81,8 @@ export var ALTS = [
   { forSlot: "legs", id: 268237, source: "The Venomous Abyss", stats: ["haste","mastery"] },
   { forSlot: "legs", id: 251141, source: "Murder Row", stats: ["haste","vers"] },
   { forSlot: "legs", id: 193759, source: "Ruby Life Pools", stats: ["haste","vers"] },
+  { forSlot: "neck", id: 268265, source: "The Venomous Abyss", stats: ["crit","haste","mastery","vers"] },
   { forSlot: "neck", id: 251142, source: "Murder Row", stats: ["haste","mastery"] },
-  { forSlot: "neck", id: 268251, source: "The Venomous Abyss", stats: ["haste","mastery"] },
   { forSlot: "neck", id: 273781, source: "Altar of Fangs", stats: ["crit","haste"] },
   { forSlot: "neck", id: 251173, source: "Den of Nalorakk", stats: ["crit","haste"] },
   { forSlot: "neck", id: 268250, source: "The Venomous Abyss", stats: ["crit","haste"] },
@@ -178,6 +178,6 @@ export var KNOWN_STATS = {
   271876:["mastery"],273649:[],273775:["mastery","vers"],273778:["haste","mastery"],
   273779:["crit","haste"],273780:["crit","mastery"],273781:["crit","haste"],273789:["crit","haste"],
   273792:["crit","haste"],273794:[],273796:[],275937:[],
-  275938:[],281227:[],
+  275938:[],281029:["haste","mastery"],281215:[],281227:[],
 };
 

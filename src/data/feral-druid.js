@@ -28,7 +28,7 @@ export var BIS = [
   { slot: "legs", id: 271527, source: "Tier", stats: ["crit","haste"] },
   { slot: "feet", id: 268261, source: "The Twin Fangs", stats: ["crit","haste"] },
   { slot: "finger1", id: 268249, source: "Vashnik the Malignant", stats: ["crit","mastery"] },
-  { slot: "finger2", id: 252258, source: "Voidscar Arena", stats: ["haste","mastery"] },
+  { slot: "finger2", id: 281029, source: "Kith'ix", stats: ["haste","mastery"] },
   { slot: "trinket1", id: 270173, source: "The Coiled Altar", stats: [] },
   { slot: "trinket2", id: 270175, source: "Ula'tek", stats: ["crit"] },
 ];
@@ -38,7 +38,7 @@ export var MYTHIC = [
   { slot: "neck", id: 251142, source: "Murder Row", stats: ["haste","mastery"] },
   { slot: "shoulder", id: 271526, source: "Tier", stats: ["crit","mastery"] },
   { slot: "back", id: 251132, source: "Murder Row", stats: ["crit","mastery"] },
-  { slot: "chest", id: 271531, source: "Tier", stats: ["crit","haste"] },
+  { slot: "chest", id: 281236, source: "Kith'ix", stats: ["crit","haste"] },
   { slot: "wrist", id: 244576, source: "Crafted", stats: [] },
   { slot: "hands", id: 271529, source: "Tier", stats: ["mastery","vers"] },
   { slot: "waist", id: 159317, source: "Temple of Sethraliss", stats: ["haste","mastery"] },
@@ -173,6 +173,7 @@ export var KNOWN_STATS = {
   271527:["crit","haste"],271528:["haste","vers"],271529:["mastery","vers"],271531:["crit","haste"],
   271875:["haste"],273774:["crit","vers"],273781:["crit","haste"],273783:["haste","mastery"],
   273791:["crit","haste"],273792:["crit","haste"],273796:[],273797:[],
-  275937:[],275938:[],281227:[],
+  275937:[],275938:[],281029:["haste","mastery"],281227:[],
+  281236:["crit","haste"],
 };
 

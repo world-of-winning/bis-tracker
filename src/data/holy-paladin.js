@@ -18,7 +18,7 @@ export var THEME = {
 export var BIS = [
   { slot: "main_hand", id: 268211, source: "The Coiled Altar", stats: ["haste","mastery"] },
   { slot: "off_hand", id: 268262, source: "Nymrissa Wavecaller", stats: ["haste","mastery"] },
-  { slot: "head", id: 271465, source: "Tier", stats: ["crit","mastery"], originalItemId: 251126 },
+  { slot: "head", id: 271465, source: "Tier", stats: ["crit","mastery"], originalItemId: 281239 },
   { slot: "neck", id: 268265, source: "Ula'tek", stats: ["crit","haste","mastery","vers"] },
   { slot: "shoulder", id: 271463, source: "Tier", stats: ["crit","mastery"], originalItemId: 251138 },
   { slot: "back", id: 268253, source: "The Coiled Altar", stats: ["haste","mastery"] },
@@ -29,9 +29,9 @@ export var BIS = [
   { slot: "legs", id: 271464, source: "Tier", stats: ["crit","haste"], originalItemId: 271878 },
   { slot: "feet", id: 268260, source: "Vashnik the Malignant", stats: ["haste","mastery"] },
   { slot: "finger1", id: 268249, source: "Vashnik the Malignant", stats: ["crit","mastery"] },
-  { slot: "finger2", id: 252258, source: "Voidscar Arena", stats: ["haste","mastery"] },
+  { slot: "finger2", id: 281029, source: "Kith'ix", stats: ["haste","mastery"] },
   { slot: "trinket1", id: 270162, source: "Nek'zali the Soulcoiler", stats: [] },
-  { slot: "trinket2", id: 270164, source: "The Lost Explorers", stats: [] },
+  { slot: "trinket2", id: 281215, source: "Kith'ix", stats: [] },
 ];
 
 export var MYTHIC = [
@@ -86,6 +86,7 @@ export var ALTS = [
   { forSlot: "neck", id: 273781, source: "Altar of Fangs", stats: ["crit","haste"] },
   { forSlot: "neck", id: 251173, source: "Den of Nalorakk", stats: ["crit","haste"] },
   { forSlot: "neck", id: 268250, source: "The Venomous Abyss", stats: ["crit","haste"] },
+  { forSlot: "ring", id: 252258, source: "Voidscar Arena", stats: ["haste","mastery"] },
   { forSlot: "ring", id: 273792, source: "Altar of Fangs", stats: ["crit","haste"] },
   { forSlot: "ring", id: 268252, source: "The Venomous Abyss", stats: ["crit","haste"] },
   { forSlot: "ring", id: 159459, source: "Kings' Rest", stats: ["haste","vers"] },
@@ -118,6 +119,7 @@ export var ALTS = [
   { forSlot: "trinket", id: 250259, source: "The Blinding Vale", stats: [] },
   { forSlot: "trinket", id: 270160, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 270163, source: "The Venomous Abyss", stats: [] },
+  { forSlot: "trinket", id: 270164, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 270165, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 270173, source: "The Venomous Abyss", stats: [] },
   { forSlot: "trinket", id: 250224, source: "Voidscar Arena", stats: [] },
@@ -172,6 +174,7 @@ export var KNOWN_STATS = {
   271466:["crit","mastery"],271468:["haste","mastery"],271878:["crit"],273649:[],
   273776:["crit","haste"],273777:["haste","vers"],273781:["crit","haste"],273787:["crit","vers"],
   273792:["crit","haste"],273795:[],273796:[],273797:[],
-  275937:[],275938:[],281227:[],
+  275937:[],275938:[],281029:["haste","mastery"],281215:[],
+  281227:[],
 };
 

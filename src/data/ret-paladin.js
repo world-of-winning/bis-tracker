@@ -17,7 +17,7 @@ export var THEME = {
 
 export var BIS = [
   { slot: "main_hand", id: 268213, source: "The Coiled Altar", stats: ["crit","mastery"] },
-  { slot: "head", id: 271465, source: "Tier", stats: ["crit","mastery"], originalItemId: 268229 },
+  { slot: "head", id: 271465, source: "Tier", stats: ["crit","mastery"], originalItemId: 281239 },
   { slot: "neck", id: 268265, source: "Ula'tek", stats: ["crit","haste","mastery","vers"] },
   { slot: "shoulder", id: 271463, source: "Tier", stats: ["crit","mastery"], originalItemId: 251138 },
   { slot: "back", id: 268253, source: "The Coiled Altar", stats: ["haste","mastery"] },
@@ -27,7 +27,7 @@ export var BIS = [
   { slot: "waist", id: 268259, source: "The Coiled Altar", stats: ["crit","mastery"] },
   { slot: "legs", id: 271464, source: "Tier", stats: ["crit","haste"], originalItemId: 271878 },
   { slot: "feet", id: 268260, source: "Vashnik the Malignant", stats: ["haste","mastery"] },
-  { slot: "finger1", id: 268249, source: "Vashnik the Malignant", stats: ["crit","mastery"] },
+  { slot: "finger1", id: 281029, source: "The Unbinding of Kith'ix", stats: ["haste","mastery"] },
   { slot: "finger2", id: 251513, source: "Crafted", stats: ["crit","mastery"] },
   { slot: "trinket1", id: 270173, source: "The Coiled Altar", stats: [] },
   { slot: "trinket2", id: 270175, source: "Ula'tek", stats: ["crit"] },
@@ -85,6 +85,7 @@ export var ALTS = [
   { forSlot: "neck", id: 251142, source: "Murder Row", stats: ["haste","mastery"] },
   { forSlot: "neck", id: 268251, source: "The Venomous Abyss", stats: ["haste","mastery"] },
   { forSlot: "ring", id: 158366, source: "Temple of Sethraliss", stats: ["crit","mastery"] },
+  { forSlot: "ring", id: 268249, source: "The Venomous Abyss", stats: ["crit","mastery"] },
   { forSlot: "ring", id: 268252, source: "The Venomous Abyss", stats: ["crit","haste"] },
   { forSlot: "ring", id: 251148, source: "Den of Nalorakk", stats: ["crit","vers"] },
   { forSlot: "ring", id: 252258, source: "Voidscar Arena", stats: ["haste","mastery"] },
@@ -172,6 +173,6 @@ export var KNOWN_STATS = {
   271466:["crit","mastery"],271468:["haste","mastery"],271878:["crit"],273776:["crit","haste"],
   273777:["haste","vers"],273781:["crit","haste"],273782:["crit","haste"],273787:["crit","vers"],
   273792:["crit","haste"],273795:[],273796:[],273797:[],
-  275937:[],275938:[],281227:[],
+  275937:[],275938:[],281029:["haste","mastery"],281227:[],
 };
 

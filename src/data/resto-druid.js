@@ -26,7 +26,7 @@ export var BIS = [
   { slot: "waist", id: 268256, source: "The Coiled Altar", stats: ["haste","mastery"] },
   { slot: "legs", id: 271527, source: "Tier", stats: ["crit","haste"], originalItemId: 268225 },
   { slot: "feet", id: 244569, source: "Crafted", stats: [] },
-  { slot: "finger1", id: 268266, source: "Nymrissa Wavecaller", stats: ["haste","vers"] },
+  { slot: "finger1", id: 281029, source: "Kithix", stats: ["haste","mastery"] },
   { slot: "finger2", id: 252258, source: "Voidscar Arena", stats: ["haste","mastery"] },
   { slot: "trinket1", id: 270167, source: "Nymrissa Wavecaller", stats: ["haste"] },
   { slot: "trinket2", id: 270162, source: "Nek'zali the Soulcoiler", stats: [] },
@@ -89,6 +89,7 @@ export var ALTS = [
   { forSlot: "ring", id: 268252, source: "The Venomous Abyss", stats: ["crit","haste"] },
   { forSlot: "ring", id: 251136, source: "Murder Row", stats: ["crit","mastery"] },
   { forSlot: "ring", id: 158366, source: "Temple of Sethraliss", stats: ["crit","mastery"] },
+  { forSlot: "ring", id: 268266, source: "The Tidebound Grotto", stats: ["haste","vers"] },
   { forSlot: "ring", id: 268249, source: "The Venomous Abyss", stats: ["crit","mastery"] },
   { forSlot: "ring", id: 162544, source: "Temple of Sethraliss", stats: ["mastery","vers"] },
   { forSlot: "ring", id: 251194, source: "The Blinding Vale", stats: ["mastery","vers"] },
@@ -182,6 +183,6 @@ export var KNOWN_STATS = {
   271529:["mastery","vers"],271531:["crit","haste"],271875:["haste"],273649:[],
   273774:["crit","vers"],273781:["crit","haste"],273791:["crit","haste"],273792:["crit","haste"],
   273796:[],273797:[],275070:["crit","haste"],275937:[],
-  275938:[],281227:[],
+  275938:[],281029:["haste","mastery"],281227:[],
 };
 

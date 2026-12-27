@@ -26,12 +26,12 @@ export var BIS = [
   { slot: "wrist", id: 239648, source: "Crafted", stats: [] },
   { slot: "hands", id: 271547, source: "Tier", stats: ["crit","haste"] },
   { slot: "waist", id: 239649, source: "Crafted", stats: [] },
-  { slot: "legs", id: 271545, source: "Tier", stats: ["haste","mastery"] },
+  { slot: "legs", id: 281235, source: "Kith'Ix", stats: ["crit","mastery"] },
   { slot: "feet", id: 268255, source: "The Coiled Altar", stats: ["haste","mastery"] },
   { slot: "finger1", id: 268252, source: "Sszorak", stats: ["crit","haste"] },
-  { slot: "finger2", id: 273792, source: "Altar of Fangs", stats: ["crit","haste"] },
+  { slot: "finger2", id: 281029, source: "Kith'Ix", stats: ["haste","mastery"] },
   { slot: "trinket1", id: 270164, source: "The Lost Explorers", stats: [] },
-  { slot: "trinket2", id: 270167, source: "Nymrissa Wavecaller", stats: ["haste"] },
+  { slot: "trinket2", id: 281215, source: "Kith'Ix", stats: [] },
 ];
 
 export var MYTHIC = [
@@ -85,6 +85,7 @@ export var ALTS = [
   { forSlot: "neck", id: 251142, source: "Murder Row", stats: ["haste","mastery"] },
   { forSlot: "neck", id: 268250, source: "The Venomous Abyss", stats: ["crit","haste"] },
   { forSlot: "neck", id: 268251, source: "The Venomous Abyss", stats: ["haste","mastery"] },
+  { forSlot: "ring", id: 273792, source: "Altar of Fangs", stats: ["crit","haste"] },
   { forSlot: "ring", id: 268249, source: "The Venomous Abyss", stats: ["crit","mastery"] },
   { forSlot: "ring", id: 252258, source: "Voidscar Arena", stats: ["haste","mastery"] },
   { forSlot: "ring", id: 251148, source: "Den of Nalorakk", stats: ["crit","vers"] },
@@ -98,6 +99,7 @@ export var ALTS = [
   { forSlot: "trinket", id: 250229, source: "Den of Nalorakk", stats: ["crit"] },
   { forSlot: "trinket", id: 193748, source: "Ruby Life Pools", stats: ["crit"] },
   { forSlot: "trinket", id: 193762, source: "Ruby Life Pools", stats: ["haste"] },
+  { forSlot: "trinket", id: 270167, source: "The Tidebound Grotto", stats: ["haste"] },
   { forSlot: "trinket", id: 270168, source: "The Venomous Abyss", stats: ["mastery"] },
   { forSlot: "trinket", id: 270169, source: "The Venomous Abyss", stats: ["haste"] },
   { forSlot: "trinket", id: 270171, source: "The Venomous Abyss", stats: ["crit"] },
@@ -168,10 +170,10 @@ export var KNOWN_STATS = {
   270161:[],270162:[],270164:[],270167:["haste"],
   270168:["mastery"],270169:["haste"],270170:[],270171:["crit"],
   270174:["mastery"],270175:["crit"],271092:["haste"],271544:["haste","vers"],
-  271545:["haste","mastery"],271547:["crit","haste"],271549:["haste","mastery"],271681:["crit","mastery"],
-  271874:["mastery"],273649:[],273773:["crit","mastery"],273778:["haste","mastery"],
-  273779:["crit","haste"],273781:["crit","haste"],273785:["haste","mastery"],273786:["crit","haste"],
-  273792:["crit","haste"],273794:[],273796:[],275937:[],
-  275938:[],281227:[],
+  271547:["crit","haste"],271549:["haste","mastery"],271681:["crit","mastery"],271874:["mastery"],
+  273649:[],273773:["crit","mastery"],273778:["haste","mastery"],273779:["crit","haste"],
+  273781:["crit","haste"],273785:["haste","mastery"],273786:["crit","haste"],273792:["crit","haste"],
+  273794:[],273796:[],275937:[],275938:[],
+  281029:["haste","mastery"],281215:[],281227:[],281235:["crit","mastery"],
 };
 
